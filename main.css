@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+body {
+   box-sizing: border-box;
+  font-family: poppins, sans-serif;
+  background-color: #F6D8C6;
+  position: relative;
+   width: 1920px;
+  height: 1080px; ;
+  margin: 0;
+  padding: 0;
+}
+
+.intro_title {
+  font-size: 96px;
+  font-weight: extra-bold;
+  color: #B88E2F;
+  text-transform: uppercase;
+}
+
+.intro_subtitle {
+  font-size: 38.42px;
+  font-weight: medium;
+  color: #B88E2F;
+  letter-spacing: 6.38px;
+  width: 463.84px;
+  padding-bottom: 32.43px;
+}
+
+.intro_text {
+  font-family: montserrat, sans-serif;
+  font-size: 18px;
+  font-weight: medium;
+  display: inline-block;
+  padding-bottom: 71.75px;
+  width: 530px;
+  height: 128.25px;
+  color: #111;
+}
+
+.social_links {
+  display: flex;
+  flex-direction: column; /* Вишиковує елементи в колонку */
+  gap: 15px;
+  width: 376.95px;
+  height: 145.27px;
+  font-family: montserrat, sans-serif;
+  font-size: 16.47px;
+  font-weight: medium;
+}
+
+.link_website {
+  color: #111;
+}
+
+.link_dribbble {
+  color: #111;
+}
+
+.link_behance {
+  color: #111;
+  text-decoration: none;
+}
+
+.img_links{
+  padding-right: 21.52px;
+}
+
+.intro_content {
+ padding: 228px 1198.57px 297.73px 183px;
+}
+
+
+.img-back {
+  position: absolute;
+  padding: 104px 524px 0 746px;
+  top: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.img-front {
+  position: absolute;
+  padding: 0 163px 67px 1107px;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
